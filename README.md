@@ -1,0 +1,1 @@
+This report analyzes data from the National Health and Nutrition Examination Survey (NHANES) conducted between August 2021 and August 2023.
